@@ -1,10 +1,13 @@
-# 🤖 Physical AI & Humanoid Robotics Textbook
+# 🤖 Physical AI & Humanoid Robotics Textbook — early prototype
+
+> **This is the early prototype.** The maintained version of this textbook — 5 modules, 16 chapters, and an AI tutor that answers from the book with cited sections — is **[physical-ai-textbook-speckit](https://github.com/asadullah48/physical-ai-textbook-speckit)**, live at **[asadullah48.github.io/physical-ai-textbook-speckit](https://asadullah48.github.io/physical-ai-textbook-speckit/)**. This repository is kept for history (Next.js + Chroma experiment) and is not updated.
+
 
 An interactive educational platform for learning Physical AI, robotics, and embodied intelligence with AI-powered tutoring and real-time simulations.
 
 ## 🌐 Live Demo
 
-**🔗 [View Live Site](https://frontend-k6n2r8rvt-asadullah-shafiques-projects.vercel.app)**
+The original Vercel preview of this prototype is no longer available. See the maintained version above.
 
 ## ✨ Features
 
